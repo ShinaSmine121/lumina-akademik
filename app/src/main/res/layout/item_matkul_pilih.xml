@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="8dp"
+    android:layout_marginTop="4dp"
+    android:layout_marginEnd="8dp"
+    android:layout_marginBottom="4dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1">
+
+        <TableRow
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <!-- No -->
+            <TextView
+                android:id="@+id/tvNo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="1"
+                android:textSize="12sp"
+                android:textColor="@color/teks_utama"
+                android:gravity="center"/>
+
+            <!-- Info Mata Kuliah -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="start"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp">
+
+                <TextView
+                    android:id="@+id/tvKodeMatkul"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="IF123"
+                    android:textSize="11sp"
+                    android:textColor="@color/teks_secondary"/>
+
+                <TextView
+                    android:id="@+id/tvNamaMatkul"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Pemrograman Mobile"
+                    android:textSize="13sp"
+                    android:textColor="@color/teks_utama"
+                    android:textStyle="bold"
+                    android:layout_marginTop="2dp"/>
+
+                <TextView
+                    android:id="@+id/tvJenisMatkul"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Wajib"
+                    android:textSize="10sp"
+                    android:textColor="@color/teks_secondary"
+                    android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <!-- SKS -->
+            <TextView
+                android:id="@+id/tvSks"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="3"
+                android:textSize="13sp"
+                android:textColor="@color/teks_utama"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <!-- Tombol Tambah -->
+            <Button
+                android:id="@+id/btnTambahMatkul"
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:text="Tambah"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:background="@drawable/selector_ultimate_primary"
+                android:stateListAnimator="@animator/anim_button_press"
+                app:backgroundTint="@null"
+                android:gravity="center"/>
+        </TableRow>
+    </TableLayout>
+
+</androidx.cardview.widget.CardView>

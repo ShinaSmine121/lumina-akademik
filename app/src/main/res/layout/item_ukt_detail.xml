@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1"
+        android:padding="12dp">
+
+        <!-- Header Detail -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Detail Pembayaran"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/teks_utama"
+                android:layout_marginBottom="8dp"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:layout_weight="1"/>
+
+            <ImageView
+                android:id="@+id/btnCloseDetail"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:src="@drawable/ic_close"
+                android:tint="@color/teks_secondary"/>
+        </TableRow>
+
+        <!-- Tanggal Pembayaran -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tanggal Pembayaran:"
+                android:textSize="12sp"
+                android:textColor="@color/teks_secondary"/>
+
+            <TextView
+                android:id="@+id/tvDetailTanggal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="15 Desember 2024"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/teks_utama"
+                android:gravity="end"/>
+        </TableRow>
+
+        <!-- Status VA -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Status VA:"
+                android:textSize="12sp"
+                android:textColor="@color/teks_secondary"/>
+
+            <TextView
+                android:id="@+id/tvDetailStatusVa"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Aktif"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/lumina_secondary"
+                android:gravity="end"/>
+        </TableRow>
+
+        <!-- Jumlah Pembayaran -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Jumlah Pembayaran:"
+                android:textSize="12sp"
+                android:textColor="@color/teks_secondary"/>
+
+            <TextView
+                android:id="@+id/tvDetailJumlah"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rp 5.000.000"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/teks_utama"
+                android:gravity="end"/>
+        </TableRow>
+
+    </TableLayout>
+
+</androidx.cardview.widget.CardView>

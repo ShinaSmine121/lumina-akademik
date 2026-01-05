@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@drawable/ic_dashboard"
+            android:title="Dashboard" />
+    </group>
+
+    <item android:title="Akademik">
+        <menu>
+
+            <item
+                android:id="@+id/menu_jadwal"
+                android:title="Jadwal Kuliah"
+                android:icon="@drawable/ic_jadwal"/>
+
+            <item
+                android:id="@+id/nav_khs"
+                android:icon="@drawable/ic_akademik"
+                android:title="Kartu Hasil Studi (KHS)" />
+
+            <item
+                android:id="@+id/nav_krs"
+                android:icon="@drawable/ic_krs"
+                android:title="Rencana Studi (KRS)" />
+
+            <item
+                android:id="@+id/nav_ukt"
+                android:icon="@drawable/ic_ukt"
+                android:title="UKT" />
+        </menu>
+    </item>
+
+    <item android:title="Pengguna">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="Keluar / Logout" />
+        </menu>
+    </item>
+
+</menu>

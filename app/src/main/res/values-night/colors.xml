@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ================= BACKGROUND ================= -->
+
+    <!-- Background utama aplikasi -->
+    <color name="background_utama">#0F172A</color> <!-- slate-900 -->
+
+    <!-- Surface / Card / Container -->
+    <color name="surface_primary">#1E293B</color> <!-- slate-800 -->
+    <color name="surface_secondary">#273449</color> <!-- soft layer -->
+
+    <!-- ================= TEXT ================= -->
+
+    <!-- Teks utama (judul, nilai penting) -->
+    <color name="teks_utama">#E5E7EB</color> <!-- gray-200 -->
+
+    <!-- Teks sekunder (label, subtitle) -->
+    <color name="teks_secondary">#94A3B8</color> <!-- slate-400 -->
+
+    <!-- Teks hint / divider -->
+    <color name="teks_hint">#64748B</color> <!-- slate-500 -->
+
+    <!-- ================= ACCENT ================= -->
+
+    <!-- Accent lembut (header card, top bar) -->
+    <color name="lumina_accent">#334155</color>
+
+    <!-- ================= BASE ================= -->
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ================= ULTIMATE BLUE (DO NOT CHANGE) ================= -->
+
+    <color name="btn_primary_start">#38BDF8</color>
+    <color name="btn_primary_end">#2563EB</color>
+
+    <color name="btn_primary_pressed_start">#0EA5E9</color>
+    <color name="btn_primary_pressed_end">#1D4ED8</color>
+
+    <!-- ================= ULTIMATE ORANGE (DO NOT CHANGE) ================= -->
+
+    <color name="btn_secondary_start">#FDBA74</color>
+    <color name="btn_secondary_end">#F97316</color>
+
+    <color name="btn_secondary_pressed_start">#EA580C</color>
+    <color name="btn_secondary_pressed_end">#FB923C</color>
+
+    <!-- ================= TABLE (DARK MODE OPTIMIZED) ================= -->
+
+    <!-- Header tabel -->
+    <color name="table_header_bg">#334155</color>
+    <color name="table_header_text">#E5E7EB</color>
+
+    <!-- Zebra rows -->
+    <color name="table_row_even">#1E293B</color> <!-- surface -->
+    <color name="table_row_odd">#24324A</color> <!-- slightly lighter -->
+
+    <!-- Divider tabel -->
+    <color name="table_divider">#334155</color>
+
+    <!-- TAMBAHKAN Warna untuk nilai/status -->
+    <color name="nilai_bagus">#4CAF50</color> <!-- Hijau -->
+    <color name="nilai_kurang">#F44336</color> <!-- Merah -->
+
+    <!-- Untuk selector button -->
+    <color name="primary_normal">#4299E1</color>
+    <color name="primary_pressed">#3182CE</color>
+    <color name="secondary_normal">#48BB78</color>
+    <color name="secondary_pressed">#38A169</color>
+
+</resources>

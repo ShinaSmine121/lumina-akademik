@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_utama">#FFFFFF</color>
+    <color name="teks_utama">#121212</color>
+    <color name="teks_secondary">#757575</color>
+
+    <color name="lumina_accent">#F2F2F2</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary -->
+    <color name="btn_primary_start">#00C6FF</color>
+    <color name="btn_primary_end">#0072FF</color>
+    <color name="btn_primary_pressed_start">#005BB5</color>
+    <color name="btn_primary_pressed_end">#0099CC</color>
+
+    <!-- Secondary -->
+    <color name="btn_secondary_start">#FFB347</color>
+    <color name="btn_secondary_end">#FF8008</color>
+    <color name="btn_secondary_pressed_start">#E65100</color>
+    <color name="btn_secondary_pressed_end">#FF9800</color>
+
+    <!-- Untuk Light Mode -->
+    <color name="table_row_even">#FFFFFF</color>
+    <color name="table_row_odd">#FFFFFF</color>
+    <color name="table_header_bg">#1E293B</color> <!-- Biru tua -->
+
+    <!-- TAMBAHKAN Warna untuk nilai/status -->
+    <color name="nilai_bagus">#4CAF50</color>
+    <color name="nilai_kurang">#F44336</color>
+    <color name="warning_yellow">#F6AD55</color>
+
+    <!-- Untuk selector button -->
+    <color name="primary_normal">#4299E1</color>
+    <color name="primary_pressed">#3182CE</color>
+    <color name="secondary_normal">#48BB78</color>
+    <color name="secondary_pressed">#38A169</color>
+
+    <!-- Tambahkan jika belum ada -->
+    <color name="lumina_primary">#4299E1</color>
+    <color name="lumina_secondary">#48BB78</color>
+
+    <!-- Tambahkan di res/values/colors.xml jika belum ada -->
+    <color name="purple_primary">#8B5CF6</color>
+    <color name="purple_dark">#7C3AED</color>
+
+
+</resources>
+

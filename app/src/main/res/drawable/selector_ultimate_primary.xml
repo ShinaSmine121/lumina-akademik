@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="45"
+                android:startColor="@color/btn_primary_pressed_start"
+                android:endColor="@color/btn_primary_pressed_end"/>
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="45"
+                android:startColor="@color/btn_primary_start"
+                android:endColor="@color/btn_primary_end"/>
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+</selector>

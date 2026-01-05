@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_utama"
+    tools:context=".TambahKrsActivity">
+
+    <!-- ================= HEADER ================= -->
+    <LinearLayout
+        android:id="@+id/headerPage"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:src="@drawable/ic_menu"
+            android:rotation="180"
+            app:tint="@color/teks_utama"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Pilih Mata Kuliah"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/teks_utama"/>
+    </LinearLayout>
+
+    <!-- ================= INFO SEMESTER ================= -->
+    <TextView
+        android:id="@+id/tvSemesterInfo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="DAFTAR MATA KULIAH SEMESTER 5"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/teks_utama"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/headerPage"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ================= CARD TABLE ================= -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardTable"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        app:cardBackgroundColor="@color/white"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSemesterInfo"
+        app:layout_constraintBottom_toTopOf="@id/cardTotalSks"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fillViewport="true"
+                android:scrollbars="horizontal|vertical">
+
+                <TableLayout
+                    android:id="@+id/tableMatkul"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="2,5" /> <!-- Stretch kolom Mata Kuliah dan Dosen -->
+            </HorizontalScrollView>
+        </ScrollView>
+    </androidx.cardview.widget.CardView>
+
+    <!-- ================= TOTAL SKS ================= -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardTotalSks"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="8dp"
+        app:cardBackgroundColor="@color/lumina_accent"
+        app:cardCornerRadius="12dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toTopOf="@id/btnSimpan"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Total SKS Terpilih:"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/teks_utama"/>
+
+            <TextView
+                android:id="@+id/tvTotalSksTerpilih"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/teks_utama"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- ================= TOMBOL SIMPAN ================= -->
+    <Button
+        android:id="@+id/btnSimpan"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Simpan KRS"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:background="@drawable/selector_ultimate_primary"
+        android:layout_margin="16dp"
+        android:stateListAnimator="@animator/anim_button_press"
+        app:backgroundTint="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ================= EMPTY STATE ================= -->
+    <TextView
+        android:id="@+id/tvEmptyMatkul"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Tidak ada mata kuliah tersedia untuk semester ini"
+        android:textColor="@color/teks_secondary"
+        android:textSize="14sp"
+        android:gravity="center"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/tvSemesterInfo"
+        app:layout_constraintBottom_toTopOf="@id/cardTotalSks"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
